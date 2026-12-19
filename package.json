@@ -1,0 +1,36 @@
+{
+  "name": "@vihangayt_npm/threads.js",
+  "version": "1.0.1",
+  "description": "Threads (Meta) scraper: posts, photos, videos, profiles and recent posts. No login or API key needed.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "threads",
+    "threads-downloader",
+    "threads-scraper",
+    "meta",
+    "instagram",
+    "video-downloader",
+    "scraper",
+    "vihangayt"
+  ],
+  "author": "VihangaYT <https://vihangayt.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vihangafr/threads-js.git"
+  },
+  "homepage": "https://vihangayt.com",
+  "bugs": {
+    "url": "https://github.com/vihangafr/threads-js/issues"
+  }
+}
